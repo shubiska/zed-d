@@ -38,7 +38,7 @@ semantic information. Themes determine the final visible colors.
 ## Language Server Support
 
 Basic LSP support for _serve-d_ is here. Configuration is done in the Zed settings, using
-a `serve-d` key under the `lsp` settings.  For example, this represents the settings we use
+a `serve-d` key under the `lsp` settings. For example, this represents the settings we use
 on a project at my employer:
 
 ```json
